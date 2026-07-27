@@ -25,7 +25,7 @@ BLOCK_SIZE = 35          # odd integer
 C = 8
 
 # --- Region-of-interest crop (fraction removed from each side) ---
-MARGIN_X_PCT = 0.25
+MARGIN_X_PCT = 0
 MARGIN_Y_PCT = 0.10
 
 # --- Hough line detection ---
